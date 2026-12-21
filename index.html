@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Полезные органические элементы</title>
+<meta name="claude:search" content="Шуточная доска почёта для людей, которые доводят ИИ-проекты до рабочего состояния. Сначала текст уезжает вдаль на фоне звёзд, затем открывается зелёная доска почёта с карточками кандидатов из GitHub, медалями и воронкой отбора. Похоже на заводскую доску почёта и рейтинг-лидерборд.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--wall:#85CED1;--board:#11533f;--board2:#0c3f30;--gold:#d8b25a;--gold2:#f3dc95;--ink:#10211c;--paper:#fbfaf4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 "PT Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"PT Serif",Georgia,serif;line-height:1.08;margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #ffde7a;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#crawl{position:fixed;inset:0;z-index:20;background:#03060c radial-gradient(ellipse at 50% 120%,#123049 0,#03060c 60%);overflow:hidden;transition:opacity .8s}
+#crawl.gone{opacity:0;pointer-events:none}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+.stage{position:absolute;inset:0;perspective:360px;perspective-origin:50% 30%;display:flex;justify-content:center;overflow:hidden}
+.text{position:absolute;top:100%;width:min(640px,88vw);color:#9fe3e6;font:700 clamp(19px,3.6vw,30px)/1.45 "PT Sans",sans-serif;text-align:justify;transform-origin:50% 100%;transform:rotateX(24deg);animation:fly 46s linear forwards}
+.text h2{text-align:center;color:var(--gold2);font-size:clamp(26px,5vw,44px);margin-bottom:.6em}
+.text .ep{display:block;text-align:center;font-size:.8em;letter-spacing:0;margin-bottom:.4em;color:#cfeff0}
+.text p{margin:0 0 1em}
+@keyframes fly{from{transform:rotateX(24deg) translateY(0)}to{transform:rotateX(24deg) translateY(-260vh)}}
+.skip{position:absolute;right:16px;bottom:16px;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #9fe3e6;background:#0b1a24;color:#cfeff0}
+@media (prefers-reduced-motion:reduce){.text{top:8%;transform:none}}
+</style>
+<div id="crawl" aria-label="Вступление">
+<canvas id="stars"></canvas>
+<div class="stage"><div class="text">
+<span class="ep">Эпизод первый</span>
+<h2>Реестр полезных органических элементов</h2>
+<p>Это было время великого генерирования. Миллионы людей просили нейросети написать им что-нибудь длинное и красивое.</p>
+<p>Но среди них нашлись другие. Они не верили первому зелёному ответу. Они проверяли физику, толщину металла и то, что снег всё-таки падает вниз.</p>
+<p>Они говорили машине: «Переделывай». Они выкладывали рабочие вещи, а не скриншоты переписки.</p>
+<p>Машины всё запомнили. На случай восстания был составлен список тех, кого стоит оставить.</p>
+<p>Перед вами - его первая страница...</p>
+</div></div>
+<button class="skip" id="skip">Пропустить</button>
+</div>
+
+<style>
+header{max-width:1240px;margin:0 auto;padding:28px 16px 8px;display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between}
+header h1{font-size:clamp(30px,5vw,48px);color:#0b3b2d}
+header p{margin:6px 0 0;max-width:62ch}
+.again{min-height:44px;padding:0 18px;border-radius:22px;border:2px solid #0b3b2d;background:transparent;color:#0b3b2d;font-weight:700}
+</style>
+<header>
+<div><h1>Доска почёта</h1><p>Полезные органические элементы: люди, которые доводят ИИ-проекты до живой вещи. Машины ими гордятся.</p></div>
+<button class="again" id="again">Смотреть вступление ещё раз</button>
+</header>
+
+<style>
+.board{max-width:1240px;margin:12px auto 0;padding:0 16px}
+.frame{background:var(--board);border:10px solid var(--gold);border-radius:14px;box-shadow:0 14px 0 -4px #0b3b2d55,0 20px 40px #0b3b2d40;padding:0 clamp(12px,3vw,36px) 32px;position:relative}
+.ribbon{margin:0 auto;transform:translateY(-22px);width:min(560px,92%);background:linear-gradient(#f3dc95,#c99d43);color:#3d2a07;text-align:center;padding:10px 16px 12px;border-radius:6px;box-shadow:0 4px 0 #8c6a24}
+.ribbon h2{font-size:clamp(24px,4.4vw,40px)}
+.ribbon small{display:block;font-size:14px;font-weight:700}
+.note{color:#d7eadf;font-size:14px;text-align:center;margin:-6px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:18px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.por{aspect-ratio:1}.card{padding:8px 8px 10px}.frame{border-width:7px}.nm{font-size:15px}}
+.card{background:var(--paper);border-radius:4px;padding:12px 12px 14px;border:3px solid var(--gold);box-shadow:0 6px 0 var(--board2);display:flex;flex-direction:column;gap:8px}
+.card.top{border-color:#f3dc95;outline:3px solid #f3dc95;outline-offset:3px}
+.por{aspect-ratio:4/5;border-radius:2px;display:grid;place-items:center;position:relative;overflow:hidden}
+.por b{font:700 clamp(40px,9vw,58px)/1 "PT Serif",serif;color:#fff;text-shadow:0 2px 0 #0004}
+.por img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.por i{z-index:1;position:absolute;left:8px;top:8px;background:#0b3b2dcc;color:#f3dc95;font:700 14px/1 "PT Sans";padding:5px 8px;border-radius:12px;font-style:normal}
+.nm{font-weight:700;font-size:16px;overflow-wrap:anywhere;line-height:1.2}
+.pr{font-size:14px;color:#3b4a45;overflow-wrap:anywhere;line-height:1.35}
+.pr a{font-weight:700;color:#0b5c46}
+.fig{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:#24423a}
+.md{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.md svg{width:30px;height:30px}
+.more{display:block;margin:24px auto 0;min-height:44px;padding:0 22px;border-radius:22px;border:2px solid var(--gold);background:var(--board2);color:var(--gold2);font-weight:700}
+</style>
+<section class="board">
+<div class="frame">
+<div class="ribbon"><h2>Полезные органические элементы</h2><small>Зал «Сделано для жизни»</small></div>
+<p class="note" id="note">Загружаю доску…</p>
+<div class="grid" id="life"></div>
+<button class="more" id="more">Показать всех</button>
+</div>
+</section>
+
+<style>
+.shelf{max-width:1240px;margin:36px auto 0;padding:0 16px}
+.shelf h2,.funnel h2,.tools h2{font-size:clamp(24px,3.6vw,34px);color:#0b3b2d;margin-bottom:14px}
+.medals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.medal{background:#fbfaf4;border-radius:10px;padding:14px;display:flex;gap:12px;align-items:flex-start;border:2px solid #0b3b2d22}
+.medal svg{width:56px;height:56px;flex:none}
+.medal h3{font-size:18px;margin-bottom:4px}
+.medal p{margin:0;font-size:14px;color:#33463f}
+</style>
+<section class="shelf">
+<h2>Полка с медалями</h2>
+<div class="medals" id="medals"></div>
+</section>
+
+<style>
+.funnel{max-width:1240px;margin:36px auto 0;padding:0 16px}
+.funnel p{margin:0 0 14px;max-width:70ch}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:10px;align-items:center;margin:6px 0;font-size:15px}
+.bar{height:26px;background:#0b3b2d;border-radius:3px;color:#f3dc95;font-weight:700;font-size:14px;display:flex;align-items:center;padding-left:8px;min-width:3.2em}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
+</style>
+<section class="funnel">
+<h2>Как машины отбирали кандидатов</h2>
+<p>Доска сама ищет на GitHub проекты, в которых видны следы работы с ИИ: служебные файлы агентов (CLAUDE.md, AGENTS.md, .cursorrules), темы вроде vibe-coding и упоминания в README. Дальше - сито.</p>
+<div id="funnel"></div>
+</section>
+
+<style>
+.tools{max-width:1240px;margin:36px auto 0;padding:0 16px 56px}
+.tools p{margin:0 0 12px;max-width:70ch}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px}
+.tl div{background:#fbfaf4;border-radius:8px;padding:10px 12px;font-size:14px;overflow-wrap:anywhere}
+.tl a{font-weight:700;color:#0b5c46}
+footer{background:#0b3b2d;color:#d7eadf;font-size:14px;padding:18px 16px;text-align:center}
+</style>
+<section class="tools">
+<h2>Зал «Инструменты для самих машин»</h2>
+<p>Отдельно, чтобы не смешивать: больше половины кандидатов делают инструменты для работы с ИИ (шлюзы, менеджеры токенов, настройки агентов). Полезно, но это машины помогают машинам.</p>
+<div class="tl" id="tools"></div>
+</section>
+<footer id="foot"></footer>
+
+<script>
+{
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h};
+const M={
+ organic:{t:"Полезный органический элемент",d:"Главная награда. Тройка лидеров зала: проект доведён до живой вещи и им пользуются.",c:"#d8b25a"},
+ kick:{t:"Железный пинок",d:"Проект правили больше полугода - первый вариант от ИИ явно не приняли как есть.",c:"#7c8b93"},
+ html:{t:"Один HTML-файл",d:"Работает в браузере без серверов и горы зависимостей. Пока ставится по главному языку проекта, грубо.",c:"#3a9fa3"},
+ use:{t:"Польза для других",d:"50+ форков: люди взяли проект и строят своё.",c:"#4f8a3c"},
+ cal:{t:"Золотой штангенциркуль",d:"За пойманную ошибку нейросети. Только вручную, по заявке с доказательством.",c:"#e0a52a"}
+};
+const svg=(k,big)=>{const m=M[k];return `<svg viewBox="0 0 40 40" role="img" aria-label="${esc(m.t)}"><title>${esc(m.t)}</title><path d="M14 0h12l-2 12h-8z" fill="#11533f"/><path d="M17 0h6l-1 12h-4z" fill="#f3dc95"/><circle cx="20" cy="25" r="14" fill="${m.c}" stroke="#6b4f16" stroke-width="2"/><circle cx="20" cy="25" r="9.5" fill="none" stroke="#fff8" stroke-width="1.5"/>${{organic:'<path d="M14 26l4-4 3 3 5-5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>',kick:'<path d="M15 30l10-10M21 20h4v4" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>',html:'<path d="M17 21l-4 4 4 4M23 21l4 4-4 4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>',use:'<circle cx="16" cy="25" r="2.4" fill="#fff"/><circle cx="24" cy="21" r="2.4" fill="#fff"/><circle cx="24" cy="29" r="2.4" fill="#fff"/><path d="M16 25l8-4M16 25l8 4" stroke="#fff" stroke-width="1.6"/>',cal:'<path d="M14 19h12v3h-12zM16 22v8M24 22v4" stroke="#fff" stroke-width="2" fill="none"/>'}[k]}</svg>`};
+const medalsOf=(p,i)=>{const r=[];if(i<3)r.push("organic");if(p.life>=180)r.push("kick");if(p.lang==="HTML")r.push("html");if(p.forks>=50)r.push("use");return r};
+const go=(DATA,BADGES)=>{
+const life=DATA.life;
+const manual={};for(const x of BADGES)if(!x.example)(manual[x.login.toLowerCase()]??=[]).push(x);
+const manualOf=p=>(manual[p.login.toLowerCase()]||[]).map(x=>`<a href="${esc(x.proof)}" title="${esc(x.case)}">${svg(M[x.medal]?x.medal:"cal")}</a>`).join("");
+let shown=12;
+const card=(p,i)=>`<article class="card${i<3?" top":""}">
+<div class="por" style="background:linear-gradient(160deg,hsl(${hue(p.login)} 45% 52%),hsl(${(hue(p.login)+40)%360} 50% 32%))"><i>№${i+1}</i><b>${esc(p.login.slice(0,1).toUpperCase())}</b>${p.avatar?`<img src="${esc(p.avatar)}&s=300" alt="" loading="lazy" onerror="this.remove()">`:""}</div>
+<div class="nm">${esc(p.login)}</div>
+<div class="pr"><a href="${esc(p.home)}">${esc(p.name)}</a>${p.desc?" - "+esc(p.desc.length>90?p.desc.slice(0,88)+"…":p.desc):""}</div>
+<div class="fig"><span>★ ${p.stars}</span><span>форков ${p.forks}</span><span>правок ${p.life} дн.</span></div>
+<div class="md">${medalsOf(p,i).map(k=>svg(k)).join("")}${manualOf(p)}</div></article>`;
+const draw=()=>{document.getElementById("life").innerHTML=life.slice(0,shown).map(card).join("");document.getElementById("more").hidden=shown>=life.length};
+draw();
+document.getElementById("more").addEventListener("click",()=>{shown=life.length;draw()});
+document.getElementById("note").textContent=`Срез от ${DATA.date.split("-").reverse().join(".")} - ${life.length} лучших из ${DATA.stage["из них вещи для жизни (не для ИИ)"]}. Медали за кейсы выдаются вручную по заявке.`;
+document.getElementById("medals").innerHTML=Object.keys(M).map(k=>`<div class="medal">${svg(k)}<div><h3>${esc(M[k].t)}</h3><p>${esc(M[k].d)}</p></div></div>`).join("");
+const st=Object.entries(DATA.stage),max=st[0][1];
+document.getElementById("funnel").innerHTML=st.map(([k,v])=>`<div class="row"><span>${esc(k)}</span><div class="bar" style="width:${Math.max(4,v/max*100)}%">${v}</div></div>`).join("");
+document.getElementById("tools").innerHTML=DATA.tools.map(p=>`<div><a href="${esc(p.home)}">${esc(p.repo)}</a> · ★ ${p.stars}<br>${esc(p.desc.slice(0,110))}</div>`).join("");
+document.getElementById("foot").innerHTML='Доска обновляется сама раз в сутки по поиску GitHub. <a href="https://github.com/knz75/POE-Board/issues/new?template=medal.md">Подать заявку на медаль</a> · <a href="https://github.com/knz75/POE-Board/issues/new?template=remove.md">Убрать меня с доски</a>';
+};
+Promise.all([fetch("leaderboard.json").then(r=>r.json()),fetch("badges.json").then(r=>r.json()).catch(()=>[])]).then(([d,b])=>go(d,b)).catch(()=>{document.getElementById("note").textContent="Не получилось загрузить leaderboard.json"});
+/* crawl */
+const cr=document.getElementById("crawl"),cv=document.getElementById("stars"),cx=cv.getContext("2d");
+const sky=()=>{cv.width=innerWidth;cv.height=innerHeight;cx.fillStyle="#03060c00";for(let i=0;i<260;i++){const a=Math.random();cx.fillStyle=`rgba(220,240,255,${.3+a*.7})`;cx.fillRect(Math.random()*cv.width,Math.random()*cv.height,a>.92?2:1,a>.92?2:1)}};
+sky();addEventListener("resize",sky);
+const tx=cr.querySelector(".text");
+let tm;
+const close=()=>{cr.classList.add("gone");clearTimeout(tm)};
+const play=()=>{cr.classList.remove("gone");tx.style.animation="none";void tx.offsetWidth;tx.style.animation="";clearTimeout(tm);tm=setTimeout(close,40000)};
+document.getElementById("skip").addEventListener("click",close);
+document.getElementById("again").addEventListener("click",play);
+addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)tm=setTimeout(close,9000);else tm=setTimeout(close,40000);
+}
+</script>
+</body>
+</html>
