@@ -122,6 +122,7 @@ header p{margin:6px 0 0;max-width:62ch}
 .tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px}
 .tl div{background:#fbfaf4;border-radius:8px;padding:10px 12px;font-size:14px;overflow-wrap:anywhere}
 .tl a{font-weight:700;color:#0b5c46}
+footer .st{margin-bottom:6px}
 footer{background:#0b3b2d;color:#d7eadf;font-size:14px;padding:18px 16px;text-align:center}
 </style>
 <section class="tools">
@@ -165,7 +166,7 @@ document.getElementById("funnel").innerHTML=st.map(([k,v])=>`<div class="row"><s
 document.getElementById("tools").innerHTML=DATA.tools.map(p=>`<div><a href="${esc(p.home)}">${esc(p.repo)}</a> · ★ ${p.stars}<br>${esc(p.desc.slice(0,110))}</div>`).join("");
 document.getElementById("foot").innerHTML='Доска обновляется сама раз в сутки по поиску GitHub. <a href="https://github.com/knz75/POE-Board/issues/new?template=medal.md">Подать заявку на медаль</a> · <a href="https://github.com/knz75/POE-Board/issues/new?template=remove.md">Убрать меня с доски</a>';
 };
-Promise.all([fetch("leaderboard.json").then(r=>r.json()),fetch("badges.json").then(r=>r.json()).catch(()=>[])]).then(([d,b])=>go(d,b)).catch(()=>{document.getElementById("note").textContent="Не получилось загрузить leaderboard.json"});
+Promise.all([fetch("leaderboard.json").then(r=>r.json()),fetch("badges.json").then(r=>r.json()).catch(()=>[]),fetch("status.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>null)]).then(([d,b,s])=>{go(d,b);if(s){const e=document.createElement("div");e.className="st";e.textContent=(s.ok?"Последнее обновление: ":"Последнее обновление не удалось: ")+s.time+(s.ok?` (${Math.round(s.seconds/60)} мин)`:" - "+s.note)+(s.errors&&s.errors.length?`, отказов поиска: ${s.errors.length}`:"");document.getElementById("foot").prepend(e)}}).catch(()=>{document.getElementById("note").textContent="Не получилось загрузить leaderboard.json"});
 /* crawl */
 const cr=document.getElementById("crawl"),cv=document.getElementById("stars"),cx=cv.getContext("2d");
 const sky=()=>{cv.width=innerWidth;cv.height=innerHeight;cx.fillStyle="#03060c00";for(let i=0;i<260;i++){const a=Math.random();cx.fillStyle=`rgba(220,240,255,${.3+a*.7})`;cx.fillRect(Math.random()*cv.width,Math.random()*cv.height,a>.92?2:1,a>.92?2:1)}};

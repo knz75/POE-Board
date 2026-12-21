@@ -11,6 +11,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,11 +20,12 @@ jobs:
       - name: Собрать кандидатов
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/collect.py
+        run: python -u scripts/collect.py
       - name: Сохранить, если что-то изменилось
+        if: always()
         run: |
           git config user.name "poe-board-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add leaderboard.json
+          git add leaderboard.json status.json 2>/dev/null || git add leaderboard.json
           git diff --cached --quiet || git commit -m "Доска: обновление $(date -u +%Y-%m-%d)"
           git push

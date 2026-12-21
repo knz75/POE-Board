@@ -16,13 +16,32 @@ def get(path, params):
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code in (401, 403, 422):
-                print("отказ", e.code, url, file=sys.stderr)
+                log("отказ", e.code, path)
+                errors.append(f"{e.code} {path}")
                 return None
+            log("ошибка", e.code, path, "- жду 30с")
             time.sleep(30)
-        except Exception:
+        except Exception as e:
+            log("сбой сети", path, e)
             time.sleep(10)
-    print("не удалось:", url, file=sys.stderr)
+    log("не удалось:", path)
+    errors.append("не удалось " + path)
     return None
+
+T0 = time.time()
+errors = []
+def log(*a):
+    print(f"[{int(time.time()-T0):4d}с]", *a, flush=True)
+
+def write_status(ok, stage, note=""):
+    json.dump({"time": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "ok": ok, "seconds": int(time.time() - T0),
+               "note": note, "errors": errors[-20:], "stage": stage},
+              open("status.json", "w"), ensure_ascii=False, indent=1)
+
+def _hook(t, v, tb):
+    write_status(False, {}, f"скрипт упал: {t.__name__}: {v}")
+    sys.__excepthook__(t, v, tb)
+sys.excepthook = _hook
 
 repos, src = {}, {}
 def add(it, why):
@@ -38,6 +57,7 @@ for t in ["vibe-coding", "claude-code", "built-with-claude", "ai-generated", "ma
             break
         for it in d["items"]:
             add(it, "topic:" + t)
+        log(f"тема {t}, стр. {page}: +{len(d['items'])}, всего {len(repos)}")
 
 # 2. Упоминания в README
 for kw in ["built with claude", "made with claude", "vibe coded", "written by claude", "generated with claude", "built with cursor", "made with chatgpt", "single html file"]:
@@ -48,6 +68,7 @@ for kw in ["built with claude", "made with claude", "vibe coded", "written by cl
             break
         for it in d["items"]:
             add(it, "readme:" + kw)
+        log(f"README «{kw}», стр. {page}: +{len(d['items'])}, всего {len(repos)}")
 
 # 3. Служебные файлы ИИ-агентов в корне репозитория
 code_only = []
@@ -56,7 +77,7 @@ for f in ["CLAUDE.md", "AGENTS.md", "GEMINI.md", ".cursorrules"]:
         d = get("/search/code", {"q": f"filename:{f} path:/", "per_page": 100, "page": page})
         time.sleep(7)
         if d is None and page == 1 and f == "CLAUDE.md":
-            print("поиск по файлам недоступен - пропускаю", file=sys.stderr)
+            log("поиск по файлам недоступен - пропускаю")
             break
         if not d or not d.get("items"):
             break
@@ -65,6 +86,7 @@ for f in ["CLAUDE.md", "AGENTS.md", "GEMINI.md", ".cursorrules"]:
             src.setdefault(fn, set()).add("file:" + f)
             if fn not in repos:
                 code_only.append(fn)
+        log(f"файл {f}, стр. {page}: +{len(d['items'])}")
 
 # данные для найденных по файлам - пачками через поиск
 batch = []
@@ -73,6 +95,7 @@ def flush(b):
     time.sleep(2.5)
     for it in (d or {}).get("items", []):
         repos[it["full_name"]] = it
+log(f"уточняю данные для {len(set(code_only))} репозиториев, найденных по файлам")
 for k in dict.fromkeys(code_only):
     if len(" ".join("repo:" + x for x in batch + [k])) > 240:
         flush(batch)
@@ -121,10 +144,13 @@ life_hall = [p for p in people if not ai.search(p["repo"] + " " + p["desc"])]
 tools_hall = [p for p in people if ai.search(p["repo"] + " " + p["desc"])]
 st["из них вещи для жизни (не для ИИ)"] = len(life_hall)
 
+log("сито:", json.dumps(st, ensure_ascii=False))
 if len(life_hall) < 10:
+    write_status(False, st, "слишком мало кандидатов - старая доска оставлена")
     sys.exit("слишком мало кандидатов - похоже, поиск не сработал; старый leaderboard.json не трогаю")
 
 json.dump({"date": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "stage": st,
            "life": life_hall[:60], "tools": tools_hall[:20]},
           open("leaderboard.json", "w"), ensure_ascii=False, indent=1)
-print(json.dumps(st, ensure_ascii=False, indent=1))
+write_status(True, st)
+log("готово")
