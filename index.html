@@ -23,12 +23,12 @@ button{font:inherit;cursor:pointer}
 #crawl{position:fixed;inset:0;z-index:20;background:#03060c radial-gradient(ellipse at 50% 120%,#123049 0,#03060c 60%);overflow:hidden;transition:opacity .8s}
 #crawl.gone{opacity:0;pointer-events:none}
 #stars{position:absolute;inset:0;width:100%;height:100%}
-.stage{position:absolute;inset:0;perspective:360px;perspective-origin:50% 30%;display:flex;justify-content:center;overflow:hidden}
-.text{position:absolute;top:100%;width:min(640px,88vw);color:#9fe3e6;font:700 clamp(19px,3.6vw,30px)/1.45 "PT Sans",sans-serif;text-align:justify;transform-origin:50% 100%;transform:rotateX(24deg);animation:fly 46s linear forwards}
-.text h2{text-align:center;color:var(--gold2);font-size:clamp(26px,5vw,44px);margin-bottom:.6em}
+.stage{position:absolute;inset:0;perspective:max(360px,60vh);perspective-origin:50% 30%;display:flex;justify-content:center;overflow:hidden}
+.text{position:absolute;top:100%;width:min(1100px,90vw);color:#9fe3e6;font:700 clamp(19px,min(3.6vw,6vh),52px)/1.45 "PT Sans",sans-serif;text-align:center;transform-origin:50% 100%;transform:rotateX(24deg);animation:fly 50s linear forwards}
+.text h2{text-align:center;color:var(--gold2);font-size:1.5em;margin-bottom:.6em}
 .text .ep{display:block;text-align:center;font-size:.8em;letter-spacing:0;margin-bottom:.4em;color:#cfeff0}
 .text p{margin:0 0 1em}
-@keyframes fly{from{transform:rotateX(24deg) translateY(0)}to{transform:rotateX(24deg) translateY(-260vh)}}
+@keyframes fly{from{transform:rotateX(24deg) translateY(0)}to{transform:rotateX(24deg) translateY(calc(-100% - 160vh))}}
 .skip{position:absolute;right:16px;bottom:16px;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #9fe3e6;background:#0b1a24;color:#cfeff0}
 @media (prefers-reduced-motion:reduce){.text{top:8%;transform:none}}
 </style>
@@ -173,11 +173,12 @@ sky();addEventListener("resize",sky);
 const tx=cr.querySelector(".text");
 let tm;
 const close=()=>{cr.classList.add("gone");clearTimeout(tm)};
-const play=()=>{cr.classList.remove("gone");tx.style.animation="none";void tx.offsetWidth;tx.style.animation="";clearTimeout(tm);tm=setTimeout(close,40000)};
+const play=()=>{cr.classList.remove("gone");tx.style.animation="none";void tx.offsetWidth;tx.style.animation="";clearTimeout(tm);tm=setTimeout(close,60000)};
 document.getElementById("skip").addEventListener("click",close);
 document.getElementById("again").addEventListener("click",play);
 addEventListener("keydown",e=>{if(e.key==="Escape")close()});
-if(matchMedia("(prefers-reduced-motion: reduce)").matches)tm=setTimeout(close,9000);else tm=setTimeout(close,40000);
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)tm=setTimeout(close,9000);else tm=setTimeout(close,60000);
+tx.addEventListener("animationend",close);
 }
 </script>
 </body>
