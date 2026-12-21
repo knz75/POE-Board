@@ -15,7 +15,8 @@ def get(path, params):
             with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            if e.code == 422:
+            if e.code in (401, 403, 422):
+                print("отказ", e.code, url, file=sys.stderr)
                 return None
             time.sleep(30)
         except Exception:
@@ -54,6 +55,9 @@ for f in ["CLAUDE.md", "AGENTS.md", "GEMINI.md", ".cursorrules"]:
     for page in range(1, 6):
         d = get("/search/code", {"q": f"filename:{f} path:/", "per_page": 100, "page": page})
         time.sleep(7)
+        if d is None and page == 1 and f == "CLAUDE.md":
+            print("поиск по файлам недоступен - пропускаю", file=sys.stderr)
+            break
         if not d or not d.get("items"):
             break
         for it in d["items"]:
