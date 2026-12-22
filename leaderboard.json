@@ -1,16 +1,16 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "stage": {
-  "найдено по признакам ИИ": 3100,
-  "личные, не форки": 2508,
-  "созданы с 2025 года": 2213,
-  "3+ звезды": 1975,
-  "небольшие": 1730,
-  "правки после первой недели": 1253,
-  "есть живая ссылка или Pages": 589,
-  "уникальных людей": 558,
-  "без сборников ссылок и промптов": 353,
-  "из них вещи для жизни (не для ИИ)": 155
+  "найдено по признакам ИИ": 3237,
+  "личные, не форки": 2596,
+  "созданы с 2025 года": 2269,
+  "3+ звезды": 2065,
+  "небольшие": 1803,
+  "правки после первой недели": 1320,
+  "есть живая ссылка или Pages": 609,
+  "уникальных людей": 579,
+  "без сборников ссылок и промптов": 370,
+  "из них вещи для жизни (не для ИИ)": 170
  },
  "life": [
   {
@@ -33,7 +33,7 @@
    "name": "NanoBananaEditor",
    "desc": "The most advanced Nano Banana image generator and editor application. Your central hub for AI image generation and revisions. Intuitive UI features re",
    "stars": 744,
-   "forks": 169,
+   "forks": 168,
    "life": 402,
    "home": "https://nanobananaeditor.dev",
    "lang": "TypeScript",
@@ -45,7 +45,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/26037703?v=4",
    "name": "yupi-hot-monitor",
    "desc": "2026 年编程导航 AI 编程实战新项目，基于 Node.js + Express + React + OpenRouter 的 AI 热点监控工具，支持多信息源聚合抓取（Twitter / Bing / HackerNews / B 站等 7+ 平台）、AI 查询扩展、AI 真假识别与相关性分析",
-   "stars": 737,
+   "stars": 738,
    "forks": 138,
    "life": 268,
    "home": "https://www.codefather.cn/course/2026625439052627970",
@@ -71,12 +71,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/12997699?v=4",
    "name": "renderlint",
    "desc": "Lint the rendered UI: catches overflowing text, low contrast, overlaps, broken responsive layouts, emoji icons and more in any web framework. Built fo",
-   "stars": 769,
-   "forks": 208,
+   "stars": 795,
+   "forks": 232,
    "life": 50,
    "home": "https://renderlint.yitec.net",
    "lang": "JavaScript",
-   "score": 51.3
+   "score": 51.8
   },
   {
    "repo": "b1rdmania/motif",
@@ -110,12 +110,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/247529250?v=4",
    "name": "MotionClone",
    "desc": "Rebuild a reference video as an editable HyperFrames project, compare the match against the original, and export an MP4.",
-   "stars": 760,
-   "forks": 87,
-   "life": 101,
+   "stars": 762,
+   "forks": 89,
+   "life": 103,
    "home": "https://motionclone.lol",
    "lang": "Python",
-   "score": 50.5
+   "score": 50.6
   },
   {
    "repo": "benmaster82/Kwipu",
@@ -138,7 +138,7 @@
    "desc": "Filekey: encrypt files with passkeys.",
    "stars": 489,
    "forks": 35,
-   "life": 594,
+   "life": 597,
    "home": "https://filekey.app",
    "lang": "Swift",
    "score": 50.1
@@ -149,12 +149,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/33656531?v=4",
    "name": "iphone-control",
    "desc": "One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, ",
-   "stars": 711,
-   "forks": 119,
+   "stars": 730,
+   "forks": 124,
    "life": 48,
    "home": "https://derrors.github.io/iphone-control/en/",
    "lang": "Rust",
-   "score": 49.5
+   "score": 49.7
   },
   {
    "repo": "liliBestCoder/ghost-proxifier-pro",
@@ -162,12 +162,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/38514467?v=4",
    "name": "ghost-proxifier-pro",
    "desc": "Ghost Proxifier Pro 是一款专为 Windows 平台打造的高性能进程级透明代理引擎，旨在解决现代复杂网络环境下的两大痛点：「特定应用不走系统代理」以及「多重 VPN/代理路由冲突」。  核心亮点描述： 真正的进程级细粒度控制：不同于传统的全局代理或 TUN 模式，它基于 MinH",
-   "stars": 640,
+   "stars": 656,
    "forks": 33,
    "life": 278,
    "home": "https://ghostproxifier.com",
    "lang": "HTML",
-   "score": 49.5
+   "score": 49.6
   },
   {
    "repo": "raghavpillai/branchlet",
@@ -214,7 +214,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/145257963?v=4",
    "name": "isle",
    "desc": "A notch-style island for GNOME and Windows that keeps your day one glance away: music with synced lyrics, notifications, calendar, focus timer, tasks,",
-   "stars": 523,
+   "stars": 524,
    "forks": 79,
    "life": 61,
    "home": "https://zickrian.me/isle-site/",
@@ -229,7 +229,7 @@
    "desc": "A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubern",
    "stars": 709,
    "forks": 37,
-   "life": 79,
+   "life": 80,
    "home": "https://paimonsoror.github.io/telltaledns/",
    "lang": "Rust",
    "score": 47.5
@@ -240,12 +240,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/52838912?v=4",
    "name": "trends-checker",
    "desc": " Python CLI for Google Trends analysis with advanced rate limiting, cookie auth, and   beautiful terminal output. Built on pytrends with enterprise fe",
-   "stars": 409,
+   "stars": 411,
    "forks": 37,
    "life": 222,
    "home": "https://trendproof.dev",
    "lang": "Python",
-   "score": 47.3
+   "score": 47.4
   },
   {
    "repo": "chr15m/minimal-pwa",
@@ -253,7 +253,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/67130?v=4",
    "name": "minimal-pwa",
    "desc": "Minimal files + config for a PWA",
-   "stars": 487,
+   "stars": 486,
    "forks": 29,
    "life": 204,
    "home": "https://mccormick.cx/minimal-pwa",
@@ -287,12 +287,25 @@
    "score": 46.5
   },
   {
+   "repo": "daugf2527/maiyulao-cad",
+   "login": "daugf2527",
+   "avatar": "https://avatars.githubusercontent.com/u/206500558?v=4",
+   "name": "maiyulao-cad",
+   "desc": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CA",
+   "stars": 703,
+   "forks": 102,
+   "life": 13,
+   "home": "https://github.com/daugf2527/maiyulao-cad#readme",
+   "lang": "Rust",
+   "score": 46.3
+  },
+  {
    "repo": "starman-tech/Mousepods",
    "login": "starman-tech",
    "avatar": "https://avatars.githubusercontent.com/u/130969243?v=4",
    "name": "Mousepods",
    "desc": "Your AirPods are a mouse: AirPods 3 head tracking on Linux, and the first public documentation of Apple RemoteHID (HID over AACP)",
-   "stars": 643,
+   "stars": 645,
    "forks": 48,
    "life": 36,
    "home": "https://starman-tech.github.io/Mousepods/",
@@ -306,7 +319,7 @@
    "name": "v-day",
    "desc": "",
    "stars": 136,
-   "forks": 1589,
+   "forks": 1588,
    "life": 11,
    "home": "https://sahilgogna.github.io/v-day/",
    "lang": "JavaScript",
@@ -331,7 +344,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/68322456?v=4",
    "name": "open-motion",
    "desc": "OpenMotion: The AI-Native Motion Design Platform, Redefining AI-Native Animation and Design. 🕹️",
-   "stars": 277,
+   "stars": 279,
    "forks": 48,
    "life": 171,
    "home": "https://yuan-manx.github.io/open-motion/",
@@ -344,7 +357,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/70132033?v=4",
    "name": "homecraft",
    "desc": "Build your own Minecraft-inspired 3D personal website. 打造「我的世界」风格3D个人网站",
-   "stars": 324,
+   "stars": 325,
    "forks": 94,
    "life": 51,
    "home": "https://terryhu.cn",
@@ -357,12 +370,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/341221214?v=4",
    "name": "gba-ds",
    "desc": "Dual-screen GBA for your Android or Linux emulation handheld.",
-   "stars": 431,
+   "stars": 434,
    "forks": 30,
-   "life": 69,
+   "life": 70,
    "home": "https://kyannon.github.io/gba-ds/",
    "lang": "C",
-   "score": 44.5
+   "score": 44.6
   },
   {
    "repo": "hansmartensdev/Astro-Rocket",
@@ -370,12 +383,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/175328259?v=4",
    "name": "Astro-Rocket",
    "desc": "A free, lightning-fast, production-ready Astro 7 starter theme with 70 components, 4 languages, projects portfolio and blog, ready for Vercel, Netlify",
-   "stars": 128,
-   "forks": 60,
+   "stars": 129,
+   "forks": 58,
    "life": 257,
    "home": "https://astrorocket.dev",
    "lang": "Astro",
-   "score": 43.9
+   "score": 43.8
   },
   {
    "repo": "madebydia/tiny-terminal",
@@ -396,7 +409,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/200389490?v=4",
    "name": "Zypheron-CLI",
    "desc": "ZYPHERON CLI Powerful command-line interface for automated security testing. Integrate ZYPHERON into your DevSecOps pipeline.   Get CLI",
-   "stars": 174,
+   "stars": 176,
    "forks": 22,
    "life": 397,
    "home": "https://zypheron.net/cli",
@@ -409,12 +422,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/61391064?v=4",
    "name": "go-anything",
    "desc": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PH",
-   "stars": 532,
+   "stars": 533,
    "forks": 43,
-   "life": 15,
+   "life": 19,
    "home": "https://go-anything.com",
    "lang": "Go",
-   "score": 43.1
+   "score": 43.6
   },
   {
    "repo": "gonzaroman/acornix",
@@ -514,11 +527,11 @@
    "name": "Snap64Recomp",
    "desc": "Native Windows, Linux, macOS and Android (beta) port of Pokémon Snap (N64) by static recompilation. Plays like the cartridge by default; every enhance",
    "stars": 151,
-   "forks": 14,
+   "forks": 15,
    "life": 86,
    "home": "https://github.com/JackandBeans/Snap64Recomp/releases/latest",
    "lang": "C++",
-   "score": 38.6
+   "score": 38.7
   },
   {
    "repo": "AlexeyInwerp/BoardRipper",
@@ -526,12 +539,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/15329525?v=4",
    "name": "BoardRipper",
    "desc": "Web-based PCB boardview viewer for board-level repair. 14 formats: BVR1/3, BRD, BDV, BDV ASC, FZ, GenCAD, Mentor Neutral, XZZ, TVW, Allegro v15-v18, A",
-   "stars": 66,
-   "forks": 21,
+   "stars": 68,
+   "forks": 22,
    "life": 272,
    "home": "https://www.ripperdoc.de/boardripper/",
    "lang": "TypeScript",
-   "score": 38.5
+   "score": 38.7
   },
   {
    "repo": "ketankauntia/gsoc-orgs",
@@ -656,12 +669,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/272746459?v=4",
    "name": "gta2-browser",
    "desc": "GTA2 (1999) in the browser: WebAssembly port with widescreen, map, and co-op / Gang Wars. Play: https://m1stermo.github.io/gta2/",
-   "stars": 100,
+   "stars": 101,
    "forks": 25,
    "life": 19,
    "home": "https://m1stermo.github.io/gta2/",
    "lang": "JavaScript",
-   "score": 35.0
+   "score": 35.1
   },
   {
    "repo": "NovusGFX/retro-design-system",
@@ -697,7 +710,7 @@
    "desc": "Stop feeding broken Markdown to your AI. A deterministic Logseq parser that preserves parent-child context for RAG, plus a 60FPS visualizer 👓 , plus w",
    "stars": 30,
    "forks": 16,
-   "life": 241,
+   "life": 242,
    "home": "https://marcoporcellato.github.io/logseq-matryca-parser/",
    "lang": "Python",
    "score": 34.2
@@ -714,6 +727,19 @@
    "home": "https://emmyhenz.github.io/movie/",
    "lang": "HTML",
    "score": 33.9
+  },
+  {
+   "repo": "easyhooon/dari",
+   "login": "easyhooon",
+   "avatar": "https://avatars.githubusercontent.com/u/51016231?v=4",
+   "name": "dari",
+   "desc": "Inspect WebView bridge messages in mobile apps in real time — Android, iOS, Kotlin Multiplatform, Flutter and React Native — from a desktop app or on ",
+   "stars": 45,
+   "forks": 5,
+   "life": 313,
+   "home": "https://easyhooon.github.io/dari/",
+   "lang": "Kotlin",
+   "score": 33.8
   },
   {
    "repo": "giladturok/CleanCV",
@@ -766,32 +792,6 @@
    "home": "https://baiyanwu.github.io/CoinMonitor/",
    "lang": "Kotlin",
    "score": 31.9
-  },
-  {
-   "repo": "aaronyang-ai/slideclean",
-   "login": "aaronyang-ai",
-   "avatar": "https://avatars.githubusercontent.com/u/104769634?v=4",
-   "name": "slideclean",
-   "desc": "Remove NotebookLM watermarks from slides. Local processing, no upload needed.",
-   "stars": 59,
-   "forks": 17,
-   "life": 20,
-   "home": "https://aaronyang-ai.github.io/slideclean/",
-   "lang": "HTML",
-   "score": 31.9
-  },
-  {
-   "repo": "Vegaleonele/github-polls-voter-auth",
-   "login": "Vegaleonele",
-   "avatar": "https://avatars.githubusercontent.com/u/191081185?v=4",
-   "name": "github-polls-voter-auth",
-   "desc": "GitHub Polls Worker 2026: CSV-Based Voting App with GitHub Auth Integration",
-   "stars": 114,
-   "forks": 0,
-   "life": 175,
-   "home": "https://vegaleonele.github.io/github-polls-voter-auth/",
-   "lang": "HTML",
-   "score": 31.8
   }
  ],
  "tools": [
@@ -801,7 +801,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/31200447?v=4",
    "name": "hcom",
    "desc": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
-   "stars": 731,
+   "stars": 732,
    "forks": 120,
    "life": 495,
    "home": "https://pypi.org/project/hcom/",
@@ -814,12 +814,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/128577470?v=4",
    "name": "Anthropic-Leaked-Source-Code",
    "desc": "CLAUDE LEAK - Full Claude Leaked Source Code",
-   "stars": 615,
+   "stars": 616,
    "forks": 765,
    "life": 73,
    "home": "https://www.serbyte.net",
    "lang": "TypeScript",
-   "score": 54.5
+   "score": 54.6
   },
   {
    "repo": "soyenriquerocha/whatsapp-agentkit",
@@ -853,7 +853,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/3125771?v=4",
    "name": "claude-token-optimizer",
    "desc": "Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures startup tokens, and keeps them sma",
-   "stars": 687,
+   "stars": 689,
    "forks": 92,
    "life": 405,
    "home": "https://www.npmjs.com/package/claude-token-optimizer",
@@ -905,7 +905,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/25631760?v=4",
    "name": "Agenvoy",
    "desc": "A local AI agent written in Go for workflow automation. Run models with Ollama, schedule tasks and share custom tools with Claude Code and Codex via a",
-   "stars": 744,
+   "stars": 745,
    "forks": 72,
    "life": 319,
    "home": "https://agenvoy.com/",
@@ -920,10 +920,10 @@
    "desc": "Turn a feature request into a pull request with a spec, automated cross-model review, live QA and evidence for each requirement. Flow-Next One and Cla",
    "stars": 739,
    "forks": 64,
-   "life": 354,
+   "life": 359,
    "home": "https://flow-next.dev",
    "lang": "Python",
-   "score": 52.3
+   "score": 52.4
   },
   {
    "repo": "shuishuipingan/qoder2api-hub",
@@ -931,8 +931,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/146746206?v=4",
    "name": "qoder2api-hub",
    "desc": "Qoder国际国内多账号反代网关，Qoder 国际国内双区多账号 OpenAI 兼容网关中枢 — COSY 签名推理、稳定设备指纹防风控、OAuth 设备授权免客户端登录、每日签到与 Pro 福利、后台定时调度器、Web 监控看板，支持 Codex / Claude Code 与标准 OpenAI ",
-   "stars": 747,
-   "forks": 176,
+   "stars": 750,
+   "forks": 177,
    "life": 93,
    "home": "https://qoder2api-hub-eybpg15659n.qoder.zone",
    "lang": "Python",
@@ -957,12 +957,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/42838667?v=4",
    "name": "open-second-brain",
    "desc": "Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections into confirmed rules, while agents ",
-   "stars": 668,
+   "stars": 669,
    "forks": 98,
-   "life": 229,
+   "life": 230,
    "home": "https://dark-factory.techmeat.dev",
    "lang": "TypeScript",
-   "score": 52.0
+   "score": 52.1
   },
   {
    "repo": "gglucass/headroom-desktop",
@@ -985,7 +985,7 @@
    "desc": "One local endpoint for Claude Code, Grok Build, Cline, Aider, Codex CLI and the SDKs, on the Claude and ChatGPT plans you already pay for, plus API ke",
    "stars": 605,
    "forks": 84,
-   "life": 256,
+   "life": 257,
    "home": "https://www.npmjs.com/package/@askalf/dario",
    "lang": "JavaScript",
    "score": 51.5
@@ -996,7 +996,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
    "name": "hive",
    "desc": "Browser-native hive-mind for CLI coding agents — Claude Code, Codex, Gemini, and OpenCode collaborate as real PTY processes via a team protocol.",
-   "stars": 621,
+   "stars": 622,
    "forks": 81,
    "life": 244,
    "home": "https://hivehq.dev",
@@ -1009,7 +1009,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/405533?v=4",
    "name": "codex-multi-auth",
    "desc": "Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recovery tools for @openai/codex",
-   "stars": 585,
+   "stars": 584,
    "forks": 77,
    "life": 292,
    "home": "https://www.npmjs.com/package/codex-multi-auth",
