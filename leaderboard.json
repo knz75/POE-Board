@@ -1,16 +1,16 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "stage": {
-  "найдено по признакам ИИ": 2688,
-  "личные, не форки": 2170,
-  "созданы с 2025 года": 1947,
-  "3+ звезды": 1947,
-  "небольшие": 1696,
-  "правки после первой недели": 1218,
-  "есть живая ссылка или Pages": 589,
-  "уникальных людей": 556,
-  "без сборников ссылок и промптов": 343,
-  "из них вещи для жизни (не для ИИ)": 147
+  "найдено по признакам ИИ": 2891,
+  "личные, не форки": 2342,
+  "созданы с 2025 года": 2087,
+  "3+ звезды": 2010,
+  "небольшие": 1742,
+  "правки после первой недели": 1259,
+  "есть живая ссылка или Pages": 609,
+  "уникальных людей": 574,
+  "без сборников ссылок и промптов": 355,
+  "из них вещи для жизни (не для ИИ)": 154
  },
  "life": [
   {
@@ -19,7 +19,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/28750?v=4",
    "name": "NanoBananaEditor",
    "desc": "The most advanced Nano Banana image generator and editor application. Your central hub for AI image generation and revisions. Intuitive UI features re",
-   "stars": 746,
+   "stars": 747,
    "forks": 167,
    "life": 402,
    "home": "https://nanobananaeditor.dev",
@@ -71,7 +71,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/247529250?v=4",
    "name": "MotionClone",
    "desc": "Rebuild a reference video as an editable HyperFrames project, compare the match against the original, and export an MP4.",
-   "stars": 797,
+   "stars": 799,
    "forks": 97,
    "life": 106,
    "home": "https://motionclone.lol",
@@ -111,11 +111,11 @@
    "name": "isle",
    "desc": "A notch-style island for GNOME and Windows that keeps your day one glance away: music with synced lyrics, notifications, calendar, focus timer, tasks,",
    "stars": 574,
-   "forks": 97,
-   "life": 66,
+   "forks": 99,
+   "life": 72,
    "home": "https://getisle.tech/",
    "lang": "Rust",
-   "score": 48.7
+   "score": 48.9
   },
   {
    "repo": "paimonsoror/telltaledns",
@@ -123,12 +123,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/935046?v=4",
    "name": "telltaledns",
    "desc": "A small, fast DNS resolver and ad blocker that explains every answer. Per-device rules, encrypted DNS, and clustering across a Raspberry Pi and Kubern",
-   "stars": 767,
+   "stars": 772,
    "forks": 42,
-   "life": 89,
+   "life": 90,
    "home": "https://paimonsoror.github.io/telltaledns/",
    "lang": "Rust",
-   "score": 48.4
+   "score": 48.5
   },
   {
    "repo": "teidesu/inugram",
@@ -136,7 +136,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/86301490?v=4",
    "name": "inugram",
    "desc": "a very cool and dog-pilled fork (or rather, patchset) of Telegram Android",
-   "stars": 322,
+   "stars": 323,
    "forks": 74,
    "life": 242,
    "home": "https://t.me/inugramci",
@@ -175,7 +175,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/52838912?v=4",
    "name": "trends-checker",
    "desc": " Python CLI for Google Trends analysis with advanced rate limiting, cookie auth, and   beautiful terminal output. Built on pytrends with enterprise fe",
-   "stars": 412,
+   "stars": 411,
    "forks": 37,
    "life": 222,
    "home": "https://trendproof.dev",
@@ -189,11 +189,11 @@
    "name": "minimal-pwa",
    "desc": "Minimal files + config for a PWA",
    "stars": 486,
-   "forks": 29,
+   "forks": 30,
    "life": 204,
    "home": "https://mccormick.cx/minimal-pwa",
    "lang": "HTML",
-   "score": 47.3
+   "score": 47.4
   },
   {
    "repo": "CodingWonders/MicroWin",
@@ -216,7 +216,7 @@
    "desc": "Live USB device tree in your terminal. Rust TUI, no root, no libusb. Full activity metrics on Linux; device tree on macOS/Windows.",
    "stars": 724,
    "forks": 13,
-   "life": 174,
+   "life": 177,
    "home": "https://gnomeria.github.io/usbtree/",
    "lang": "Rust",
    "score": 46.7
@@ -227,7 +227,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/130969243?v=4",
    "name": "Mousepods",
    "desc": "Your AirPods are a mouse: AirPods 3 head tracking on Linux, and the first public documentation of Apple RemoteHID (HID over AACP)",
-   "stars": 664,
+   "stars": 667,
    "forks": 52,
    "life": 36,
    "home": "https://starman-tech.github.io/Mousepods/",
@@ -253,12 +253,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/68322456?v=4",
    "name": "open-motion",
    "desc": "OpenMotion: The AI-Native Motion Design Platform, Redefining AI-Native Animation and Design. 🕹️",
-   "stars": 294,
+   "stars": 293,
    "forks": 50,
-   "life": 181,
+   "life": 183,
    "home": "https://yuan-manx.github.io/open-motion/",
    "lang": "TypeScript",
-   "score": 46.2
+   "score": 46.3
   },
   {
    "repo": "SahilGogna/v-day",
@@ -267,7 +267,7 @@
    "name": "v-day",
    "desc": "",
    "stars": 136,
-   "forks": 1593,
+   "forks": 1592,
    "life": 11,
    "home": "https://sahilgogna.github.io/v-day/",
    "lang": "JavaScript",
@@ -292,7 +292,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/38683527?v=4",
    "name": "Project-Midas",
    "desc": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op, ",
-   "stars": 498,
+   "stars": 500,
    "forks": 31,
    "life": 68,
    "home": "https://discord.gg/Hb8tUsaHrW",
@@ -305,12 +305,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/8674411?v=4",
    "name": "retirement-planner",
    "desc": "Retirement planner for the US and Canada: tax-aware withdrawals, risk simulation, runs in your browser",
-   "stars": 170,
+   "stars": 175,
    "forks": 37,
    "life": 370,
    "home": "https://mjcrepeau.github.io/retirement-planner/",
    "lang": "TypeScript",
-   "score": 44.7
+   "score": 44.8
   },
   {
    "repo": "boracomet/go-anything",
@@ -318,7 +318,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/61391064?v=4",
    "name": "go-anything",
    "desc": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PH",
-   "stars": 595,
+   "stars": 598,
    "forks": 48,
    "life": 20,
    "home": "https://go-anything.com",
@@ -410,7 +410,7 @@
    "name": "kiro-pro-free",
    "desc": "Educational tool demonstrating IDE bypass techniques for Kiro IDE. ⚠️ Partially compatible - Machine ID reset ✅ | Auto-update disable ✅",
    "stars": 175,
-   "forks": 50,
+   "forks": 49,
    "life": 36,
    "home": "https://kiro.dev/",
    "lang": "Python",
@@ -436,11 +436,11 @@
    "name": "BoardRipper",
    "desc": "Web-based PCB boardview viewer for board-level repair. 14 formats: BVR1/3, BRD, BDV, BDV ASC, FZ, GenCAD, Mentor Neutral, XZZ, TVW, Allegro v15-v18, A",
    "stars": 76,
-   "forks": 22,
-   "life": 282,
+   "forks": 24,
+   "life": 287,
    "home": "https://www.ripperdoc.de/boardripper/",
    "lang": "TypeScript",
-   "score": 39.3
+   "score": 39.5
   },
   {
    "repo": "dijith-481/Markweavia",
@@ -534,6 +534,19 @@
    "score": 37.0
   },
   {
+   "repo": "macchinina/layby",
+   "login": "macchinina",
+   "avatar": "https://avatars.githubusercontent.com/u/363050468?v=4",
+   "name": "layby",
+   "desc": "Web players, live TV, games and cockpits on the Android Auto screen when you're parked, and Layby Web at getlayby.com/car for cars without Android Aut",
+   "stars": 131,
+   "forks": 23,
+   "life": 31,
+   "home": "https://getlayby.com",
+   "lang": "JavaScript",
+   "score": 37.0
+  },
+  {
    "repo": "ALMSTRA/idv7lol",
    "login": "ALMSTRA",
    "avatar": "https://avatars.githubusercontent.com/u/31570978?v=4",
@@ -541,10 +554,23 @@
    "desc": "Open-source BMW iDrive 7 custom digital cluster platform, visual theme editor and development toolkit",
    "stars": 104,
    "forks": 21,
-   "life": 50,
+   "life": 52,
    "home": "https://www.idv7lol.com",
    "lang": "TypeScript",
-   "score": 36.8
+   "score": 36.9
+  },
+  {
+   "repo": "bennettc1213/clipmint-app",
+   "login": "bennettc1213",
+   "avatar": "https://avatars.githubusercontent.com/u/215747165?v=4",
+   "name": "clipmint-app",
+   "desc": "Free, open-source AI video clipper (OpusClip alternative). Long video in, captioned vertical clips out. Runs in your browser — web, Windows, macOS, Li",
+   "stars": 171,
+   "forks": 35,
+   "life": 9,
+   "home": "https://bennettc1213.github.io/clipmint-app/",
+   "lang": "JavaScript",
+   "score": 36.7
   },
   {
    "repo": "johnowhitaker/inkwash",
@@ -560,17 +586,30 @@
    "score": 36.7
   },
   {
-   "repo": "bennettc1213/clipmint-app",
-   "login": "bennettc1213",
-   "avatar": "https://avatars.githubusercontent.com/u/215747165?v=4",
-   "name": "clipmint-app",
-   "desc": "Free, open-source AI video clipper (OpusClip alternative). Long video in, captioned vertical clips out. Runs in your browser — web, Windows, macOS, Li",
-   "stars": 163,
-   "forks": 33,
-   "life": 9,
-   "home": "https://bennettc1213.github.io/clipmint-app/",
-   "lang": "JavaScript",
-   "score": 36.3
+   "repo": "DeadInternetStudios/devception",
+   "login": "DeadInternetStudios",
+   "avatar": "https://avatars.githubusercontent.com/u/132347856?v=4",
+   "name": "devception",
+   "desc": "Game jam generator: roll a random game jam idea, name or genre on a slot machine. Game jam idea generator, ideas generator, concept generator, genre g",
+   "stars": 146,
+   "forks": 12,
+   "life": 28,
+   "home": "https://deadinternet.com/vibe-coding-game-ideas",
+   "lang": "TypeScript",
+   "score": 35.7
+  },
+  {
+   "repo": "NovusGFX/retro-design-system",
+   "login": "NovusGFX",
+   "avatar": "https://avatars.githubusercontent.com/u/149336390?v=4",
+   "name": "retro-design-system",
+   "desc": "53 retro HTML/CSS UI themes for AI-assisted frontend development. Windows 95, CRT, vaporwave, DOS, arcade, mainframe, and more.",
+   "stars": 92,
+   "forks": 4,
+   "life": 189,
+   "home": "https://novusgfx.github.io/retro-design-system/",
+   "lang": "HTML",
+   "score": 35.3
   },
   {
    "repo": "M1sterMo/gta2-browser",
@@ -584,32 +623,6 @@
    "home": "https://m1stermo.github.io/gta2/",
    "lang": "JavaScript",
    "score": 35.3
-  },
-  {
-   "repo": "NovusGFX/retro-design-system",
-   "login": "NovusGFX",
-   "avatar": "https://avatars.githubusercontent.com/u/149336390?v=4",
-   "name": "retro-design-system",
-   "desc": "53 retro HTML/CSS UI themes for AI-assisted frontend development. Windows 95, CRT, vaporwave, DOS, arcade, mainframe, and more.",
-   "stars": 91,
-   "forks": 4,
-   "life": 189,
-   "home": "https://novusgfx.github.io/retro-design-system/",
-   "lang": "HTML",
-   "score": 35.2
-  },
-  {
-   "repo": "DeadInternetStudios/devception",
-   "login": "DeadInternetStudios",
-   "avatar": "https://avatars.githubusercontent.com/u/132347856?v=4",
-   "name": "devception",
-   "desc": "Game jam generator: roll a random game jam idea, name or genre on a slot machine. Game jam idea generator, ideas generator, concept generator, genre g",
-   "stars": 146,
-   "forks": 12,
-   "life": 16,
-   "home": "https://deadinternet.com/vibe-coding-game-ideas",
-   "lang": "TypeScript",
-   "score": 34.5
   },
   {
    "repo": "emmyhenz/movie",
@@ -658,7 +671,7 @@
    "desc": "GitHub Polls Worker 2026: CSV-Based Voting App with GitHub Auth Integration",
    "stars": 114,
    "forks": 0,
-   "life": 185,
+   "life": 186,
    "home": "https://vegaleonele.github.io/github-polls-voter-auth/",
    "lang": "HTML",
    "score": 32.0
@@ -721,12 +734,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/668505?v=4",
    "name": "brewlog",
    "desc": "B{rew}log is a self-hosted coffee logging platform for tracking your roasters, roasts, brews, cafes and brewing gear.",
-   "stars": 17,
+   "stars": 18,
    "forks": 6,
-   "life": 390,
+   "life": 402,
    "home": "https://coffee.jnsgr.uk",
    "lang": "Rust",
-   "score": 30.6
+   "score": 30.9
   },
   {
    "repo": "JGalego/RunNX",
@@ -760,12 +773,12 @@
    "avatar": "https://avatars.githubusercontent.com/u/360934322?v=4",
    "name": "GlassShell",
    "desc": "Native, portable-first Windows 10/11 desktop shell in Rust (Direct3D 11 + Direct2D + DirectComposition)",
-   "stars": 108,
+   "stars": 110,
    "forks": 3,
-   "life": 15,
+   "life": 16,
    "home": "https://leqsiii.github.io/GlassShell/",
    "lang": "Rust",
-   "score": 30.0
+   "score": 30.2
   },
   {
    "repo": "abhinavsaini1/grand-tour-codebase-walkthrough",
@@ -775,23 +788,10 @@
    "desc": "Grand Tour: Interactive Codebase Architecture Walkthrough and Verification Quiz",
    "stars": 163,
    "forks": 0,
-   "life": 34,
+   "life": 35,
    "home": "https://abhinavsaini1.github.io/grand-tour-codebase-walkthrough/",
    "lang": "HTML",
    "score": 29.9
-  },
-  {
-   "repo": "Pranesh-2005/AI-Generated-Video-Detector",
-   "login": "Pranesh-2005",
-   "avatar": "https://avatars.githubusercontent.com/u/150977208?v=4",
-   "name": "AI-Generated-Video-Detector",
-   "desc": "🚀 Deepfake Detector – Open-source tool to spot fake images, videos & audio using EfficientNetV2 + MTCNN. ⚡ Frame-by-frame analysis for high-accuracy d",
-   "stars": 31,
-   "forks": 5,
-   "life": 104,
-   "home": "https://deepfakevideodetector.vercel.app",
-   "lang": "Python",
-   "score": 29.8
   }
  ],
  "tools": [
@@ -814,7 +814,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/128577470?v=4",
    "name": "Anthropic-Leaked-Source-Code",
    "desc": "CLAUDE LEAK - Full Claude Leaked Source Code",
-   "stars": 619,
+   "stars": 620,
    "forks": 766,
    "life": 73,
    "home": "https://www.serbyte.net",
@@ -840,7 +840,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/74981769?v=4",
    "name": "claw-orchestrator",
    "desc": "Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write pass. Cross",
-   "stars": 682,
+   "stars": 683,
    "forks": 118,
    "life": 334,
    "home": "https://github.com/Enderfga/claw-orchestrator#readme",
@@ -861,6 +861,19 @@
    "score": 53.3
   },
   {
+   "repo": "kadevin/ilab-conjure",
+   "login": "kadevin",
+   "avatar": "https://avatars.githubusercontent.com/u/1709751?v=4",
+   "name": "ilab-conjure",
+   "desc": "本地优先的多模型 AI 图片生成工作台，支持 GPT Image、Gemini、图像编辑、素材库、模板与并发任务。Local-first AI image workbench for GPT Image & Gemini, with editing, reusable assets, templat",
+   "stars": 757,
+   "forks": 125,
+   "life": 206,
+   "home": "https://github.com/kadevin/ilab-conjure/releases/latest",
+   "lang": "JavaScript",
+   "score": 53.0
+  },
+  {
    "repo": "chattymin/PokeTokenBar",
    "login": "chattymin",
    "avatar": "https://avatars.githubusercontent.com/u/52882799?v=4",
@@ -874,26 +887,13 @@
    "score": 52.9
   },
   {
-   "repo": "kadevin/ilab-conjure",
-   "login": "kadevin",
-   "avatar": "https://avatars.githubusercontent.com/u/1709751?v=4",
-   "name": "ilab-conjure",
-   "desc": "本地优先的多模型 AI 图片生成工作台，支持 GPT Image、Gemini、图像编辑、素材库、模板与并发任务。Local-first AI image workbench for GPT Image & Gemini, with editing, reusable assets, templat",
-   "stars": 757,
-   "forks": 126,
-   "life": 200,
-   "home": "https://github.com/kadevin/ilab-conjure/releases/latest",
-   "lang": "JavaScript",
-   "score": 52.9
-  },
-  {
    "repo": "pardnchiu/Agenvoy",
    "login": "pardnchiu",
    "avatar": "https://avatars.githubusercontent.com/u/25631760?v=4",
    "name": "Agenvoy",
    "desc": "A local AI agent written in Go for workflow automation. Run models with Ollama, schedule tasks and share custom tools with Claude Code and Codex via a",
-   "stars": 788,
-   "forks": 70,
+   "stars": 795,
+   "forks": 71,
    "life": 329,
    "home": "https://agenvoy.com/",
    "lang": "Go",
@@ -906,7 +906,7 @@
    "name": "cursor-commands",
    "desc": "Cursor Custom Slash Commands",
    "stars": 674,
-   "forks": 71,
+   "forks": 72,
    "life": 425,
    "home": "https://cursor.com/changelog/1-6",
    "lang": "JavaScript",
@@ -918,8 +918,8 @@
    "avatar": "https://avatars.githubusercontent.com/u/146746206?v=4",
    "name": "qoder2api-hub",
    "desc": "Qoder国际国内多账号反代网关，Qoder 国际国内双区多账号 OpenAI 兼容网关中枢 — COSY 签名推理、稳定设备指纹防风控、OAuth 设备授权免客户端登录、每日签到与 Pro 福利、后台定时调度器、Web 监控看板，支持 Codex / Claude Code 与标准 OpenAI ",
-   "stars": 771,
-   "forks": 180,
+   "stars": 773,
+   "forks": 181,
    "life": 97,
    "home": "https://qoder2api-hub-eybpg15659n.qoder.zone",
    "lang": "Python",
@@ -933,7 +933,7 @@
    "desc": "Turn a feature request into a pull request with a spec, automated cross-model review, live QA and evidence for each requirement. Flow-Next One and Cla",
    "stars": 739,
    "forks": 64,
-   "life": 364,
+   "life": 370,
    "home": "https://flow-next.dev",
    "lang": "Python",
    "score": 52.4
@@ -970,9 +970,9 @@
    "avatar": "https://avatars.githubusercontent.com/u/263217947?v=4",
    "name": "dario",
    "desc": "One local endpoint for Claude Code, Grok Build, Cline, Aider, Codex CLI and the SDKs, on the Claude and ChatGPT plans you already pay for, plus API ke",
-   "stars": 610,
-   "forks": 85,
-   "life": 265,
+   "stars": 609,
+   "forks": 86,
+   "life": 267,
    "home": "https://www.npmjs.com/package/@askalf/dario",
    "lang": "JavaScript",
    "score": 51.6
@@ -996,7 +996,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
    "name": "hive",
    "desc": "Browser-native hive-mind for CLI coding agents — Claude Code, Codex, Gemini, and OpenCode collaborate as real PTY processes via a team protocol.",
-   "stars": 628,
+   "stars": 629,
    "forks": 84,
    "life": 244,
    "home": "https://hivehq.dev",
@@ -1009,7 +1009,7 @@
    "avatar": "https://avatars.githubusercontent.com/u/8178508?v=4",
    "name": "immersive-language-learning-with-live-api",
    "desc": "Immergo is an immersive language learning application powered by the Google Gemini Live SDK. It simulates real-world roleplay scenarios (e.g., buying ",
-   "stars": 527,
+   "stars": 528,
    "forks": 180,
    "life": 135,
    "home": "https://immersive-language-learning.app",
@@ -1017,29 +1017,29 @@
    "score": 51.4
   },
   {
-   "repo": "lout33/symbiotic-ai",
-   "login": "lout33",
-   "avatar": "https://avatars.githubusercontent.com/u/40863861?v=4",
-   "name": "symbiotic-ai",
-   "desc": "A symbiotic AI agent that remembers everything, challenges you, and extends your cognition.",
-   "stars": 737,
-   "forks": 72,
-   "life": 191,
-   "home": "https://symbiotic.makestudio.app/",
-   "lang": "Shell",
-   "score": 51.3
-  },
-  {
    "repo": "sleepinginsummer/agent-browser-cli",
    "login": "sleepinginsummer",
    "avatar": "https://avatars.githubusercontent.com/u/39239434?v=4",
    "name": "agent-browser-cli",
    "desc": "使用 agent-browser-cli 进行浏览器感知与控制。适用于标签页扫描/切换、页面 JS 执行、Cookie、CDP、contentSettings、截图、文件上传、下拉框点击、tmwd_cdp_bridge 初始化和 Web 工具排障",
-   "stars": 654,
+   "stars": 655,
    "forks": 73,
-   "life": 235,
+   "life": 237,
    "home": "https://www.npmjs.com/package/@sleepinsummer/agent-browser-cli",
    "lang": "Rust",
+   "score": 51.3
+  },
+  {
+   "repo": "lout33/symbiotic-ai",
+   "login": "lout33",
+   "avatar": "https://avatars.githubusercontent.com/u/40863861?v=4",
+   "name": "symbiotic-ai",
+   "desc": "A symbiotic AI agent that remembers everything, challenges you, and extends your cognition.",
+   "stars": 738,
+   "forks": 71,
+   "life": 191,
+   "home": "https://symbiotic.makestudio.app/",
+   "lang": "Shell",
    "score": 51.2
   },
   {
